@@ -79,6 +79,12 @@ GitHub Pages serves the root of the `main` branch. Changes pushed to `main` are 
 
 Contributions, bug reports, and ideas are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and verification checklist. Open an issue to discuss substantial changes, or submit a focused pull request.
 
+## Support the project
+
+If SkyHand made you smile, you can support its development on
+[Ko-fi](https://ko-fi.com/alzin). Support is optional and buys no priority on
+issues or pull requests.
+
 ## License
 
 SkyHand's source is available under the [MIT License](LICENSE). Third-party libraries, fonts, and model assets remain under their respective licenses.
