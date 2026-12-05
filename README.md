@@ -82,7 +82,8 @@ Contributions, bug reports, and ideas are welcome! See [CONTRIBUTING.md](CONTRIB
 ## Support the project
 
 If SkyHand made you smile, you can support its development on
-[Ko-fi](https://ko-fi.com/alzin). Support is optional and buys no priority on
+[Ko-fi](https://ko-fi.com/alzin),
+[PayPal](https://paypal.me/ghaithalzin) or [card via Stripe](https://buy.stripe.com/9B6bJ2e9Deue0PT7nN7N600). Support is optional and buys no priority on
 issues or pull requests.
 
 ## License
